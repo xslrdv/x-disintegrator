@@ -31,8 +31,8 @@ A **Minecraft** mod for **NeoForge** that introduces a balanced, industrial-styl
 
 Aside from the required core **X in Tech** mod, **X in Tech: Disintegrator** works seamlessly with any Forge Energy (FE) compatible power source. Pairing it with **my** other *balanced*, *industrial-style* addons creates a cohesive tech ecosystem:
 
-* **⚡ [X in Tech: Generators](https://www.curseforge.com/minecraft/mc-mods/xintech-generators)** on CurseForge - Power generation to keep your Disintegrator charged and ready for heavy mining.
-* **📦 [X in Tech: Storage & Transporters](https://www.curseforge.com/minecraft/mc-mods/xintech-storagetransporters)** on CurseForge - Energy routing, power transfer, and dedicated charging containers to effortlessly recharge your Disintegrator between expeditions.
+* **⚡ X in Tech: Generators** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech-generators)) - Power generation to keep your Disintegrator charged and ready for heavy mining.
+* **📦 X in Tech: Storage & Transporters** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech-storagetransporters)) - Energy routing, power transfer, and dedicated charging containers to effortlessly recharge your Disintegrator between expeditions.
 
 ---
 
@@ -40,7 +40,7 @@ Aside from the required core **X in Tech** mod, **X in Tech: Disintegrator** wor
 
 * **Minecraft**: `26.3`
 * Mod Loader: **NeoForge** `26.3.0.95+`
-* Required Mod: **X in Tech** `1.0.0+` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech), [Modrinth](https://modrinth.com/discover/mods))
+* Required Mod: **X in Tech** `1.0.0+` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech))
 
 ---
 
