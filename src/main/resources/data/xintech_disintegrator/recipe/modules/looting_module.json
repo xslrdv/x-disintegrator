@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LRL",
+    "EXE",
+    "LCL"
+  ],
+  "key": {
+    "X": "xintech:module_base",
+    "R": "minecraft:redstone",
+    "L": "minecraft:lapis_lazuli",
+    "E": "minecraft:emerald",
+    "C": "minecraft:crying_obsidian"
+  },
+  "result": {
+    "id": "xintech_disintegrator:looting_module",
+    "count": 1
+  }
+}

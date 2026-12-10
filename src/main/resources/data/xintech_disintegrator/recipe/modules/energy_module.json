@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "xintech:module_base",
+    "minecraft:redstone",
+    "xintech:accumulator",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "xintech_disintegrator:energy_module",
+    "count": 1
+  }
+}

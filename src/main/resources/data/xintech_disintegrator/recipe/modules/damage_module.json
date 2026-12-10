@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "DXD",
+    " I "
+  ],
+  "key": {
+    "X": "xintech:module_base",
+    "R": "minecraft:redstone",
+    "I": "xintech:xinte_ingot",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "xintech_disintegrator:damage_module",
+    "count": 1
+  }
+}

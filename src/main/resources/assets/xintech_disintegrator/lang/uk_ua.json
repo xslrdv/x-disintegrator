@@ -1,0 +1,85 @@
+{
+  "item.xintech_disintegrator.disintegrator": "Дезінтегратор",
+  "item.xintech_disintegrator.disintegrator.desc": "Енергетичний мультиінструмент із можливістю налаштування за допомогою модульних покращень.",
+  
+  "key.xintech_disintegrator.mode_menu": "Меню режимів дезінтегратора",
+  "key.xintech_disintegrator.efficiency_menu": "Меню ефективності дезінтегратора",
+  "key.xintech_disintegrator.modification_menu": "Меню модифікації дезінтегратора",
+
+  "tooltip.xintech_disintegrator.mode": "Режим: %s",
+  "tooltip.xintech_disintegrator.efficiency": "Ефективність: %s",
+  "tooltip.xintech_disintegrator.modules": "Модулі: %s",
+  "tooltip.xintech_disintegrator.stored_energy": "Енергія: %s",
+  
+  "module.xintech_disintegrator.efficiency": "Ефективність",
+  "module.xintech_disintegrator.hoe": "Мотика",
+  "module.xintech_disintegrator.shears": "Ножиці",
+  "module.xintech_disintegrator.utility": "Утилітарний",
+  "module.xintech_disintegrator.silk_touch": "Шовковий дотик",
+  "module.xintech_disintegrator.energy": "Енергія",
+  "module.xintech_disintegrator.energy_saving": "Енергозбереження",
+  "module.xintech_disintegrator.fortune": "Удача",
+  "module.xintech_disintegrator.looting": "Грабунок",
+  "module.xintech_disintegrator.damage": "Шкода",
+  "module.xintech_disintegrator.attack_speed": "Швидкість атаки",
+  "module.xintech_disintegrator.sweep": "Нищівне лезо",
+
+  "mode.xintech_disintegrator.default": "Звичайний",
+  "mode.xintech_disintegrator.silk_touch": "Шовковий дотик",
+  "mode.xintech_disintegrator.hoe": "Мотика",
+  "mode.xintech_disintegrator.shears": "Ножиці",
+  "mode.xintech_disintegrator.utility": "Утилітарний",
+
+  "efficiency.xintech_disintegrator.off": "Вимк.",
+  "efficiency.xintech_disintegrator.slow": "Повільна",
+  "efficiency.xintech_disintegrator.normal": "Звичайна",
+  "efficiency.xintech_disintegrator.fast": "Швидка",
+
+  "container.xintech_disintegrator.modification": "Модифікація дезінтегратора",
+
+  "tooltip.xintech_disintegrator.modification.installed": "Встановлено: %s/%s",
+  "tooltip.xintech_disintegrator.modification.toggle_hint": "Shift + ПКМ, щоб увімкнути/вимкнути модуль",
+  "tooltip.xintech_disintegrator.modification.remove_hint": "CTRL + ПКМ, щоб вилучити 1 модуль",
+  "tooltip.xintech_disintegrator.modification.enabled": "Увімкнено",
+  "tooltip.xintech_disintegrator.modification.disabled": "Вимкнено",
+  "tooltip.xintech_disintegrator.modification.energy": "Енергія",
+
+  "tooltip.xintech_disintegrator.module.target": "Ціль: %s",
+  "tooltip.xintech_disintegrator.module.max": "Макс.: %s",
+
+  "item.xintech_disintegrator.hoe_module": "Модуль мотики",
+  "item.xintech_disintegrator.hoe_module.desc": "Відкриває режим мотики для орання землі та збору врожаю.",
+
+  "item.xintech_disintegrator.shears_module": "Модуль ножиць",
+  "item.xintech_disintegrator.shears_module.desc": "Відкриває режим ножиць для стрижки мобів і добування тендітних блоків.",
+
+  "item.xintech_disintegrator.utility_module": "Утилітарний модуль",
+  "item.xintech_disintegrator.utility_module.desc": "Відкриває утилітарний режим для дій сокири та лопати на ПКМ.",
+  
+  "item.xintech_disintegrator.silk_touch_module": "Модуль шовкового дотику",
+  "item.xintech_disintegrator.silk_touch_module.desc": "Відкриває режим шовкового дотику для добування крихких блоків неушкодженими за рахунок значно більшої витрати енергії.",
+
+  "item.xintech_disintegrator.efficiency_module": "Модуль ефективності",
+  "item.xintech_disintegrator.efficiency_module.desc": "Відкриває вищі рівні ефективності для ще швидшого копання за рахунок підвищеної витрати енергії.",
+
+  "item.xintech_disintegrator.energy_module": "Енергетичний модуль",
+  "item.xintech_disintegrator.energy_module.desc": "Збільшує енергоємність інструмента на 4K FE за кожен модуль.",
+
+  "item.xintech_disintegrator.energy_saving_module": "Енергозберігальний модуль",
+  "item.xintech_disintegrator.energy_saving_module.desc": "Зменшує енергоспоживання інструмента на 10% за кожен модуль.",
+
+  "item.xintech_disintegrator.fortune_module": "Модуль удачі",
+  "item.xintech_disintegrator.fortune_module.desc": "Надає ефект чарів «Удача» за кожен модуль під час видобутку блоків (вимкнено в режимі шовкового дотику).",
+
+  "item.xintech_disintegrator.looting_module": "Модуль грабунку",
+  "item.xintech_disintegrator.looting_module.desc": "Надає ефект чарів «Грабунок» за кожен модуль під час вбивства мобів.",
+
+  "item.xintech_disintegrator.damage_module": "Модуль шкоди",
+  "item.xintech_disintegrator.damage_module.desc": "Додає +2,5 шкоди від атаки за кожен модуль ціною підвищеної витрати енергії.",
+
+  "item.xintech_disintegrator.attack_speed_module": "Модуль швидкості атаки",
+  "item.xintech_disintegrator.attack_speed_module.desc": "Додає +0,2 швидкості атаки за кожен модуль ціною підвищеної витрати енергії.",
+
+  "item.xintech_disintegrator.sweep_module": "Модуль нищівного леза",
+  "item.xintech_disintegrator.sweep_module.desc": "Надає розмашисту атаку меча для ураження кількох цілей одночасно."
+}

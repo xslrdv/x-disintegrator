@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LRL",
+    "DXD",
+    "LCL"
+  ],
+  "key": {
+    "X": "xintech:module_base",
+    "R": "minecraft:redstone",
+    "L": "minecraft:lapis_lazuli",
+    "D": "minecraft:diamond",
+    "C": "minecraft:crying_obsidian"
+  },
+  "result": {
+    "id": "xintech_disintegrator:fortune_module",
+    "count": 1
+  }
+}

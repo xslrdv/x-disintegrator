@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GRG",
+    "EXC",
+    "GMG"
+  ],
+  "key": {
+    "X": "xintech:module_base",
+    "R": "minecraft:redstone",
+    "E": "minecraft:repeater",
+    "C": "minecraft:comparator",
+    "G": "minecraft:gold_nugget",
+    "M": "xintech:microchip"
+  },
+  "result": {
+    "id": "xintech_disintegrator:energy_saving_module",
+    "count": 1
+  }
+}
+
+

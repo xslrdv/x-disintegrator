@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DDD",
+    "XMX",
+    "XAX"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "X": "xintech:xinte_ingot",
+    "M": "xintech:microchip",
+    "A": "xintech:accumulator"
+  },
+  "result": {
+    "id": "xintech_disintegrator:disintegrator",
+    "count": 1
+  }
+}

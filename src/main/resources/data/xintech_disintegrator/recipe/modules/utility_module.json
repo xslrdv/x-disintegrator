@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "xintech:module_base",
+    "minecraft:redstone",
+    "#minecraft:axes",
+    "#minecraft:shovels"
+  ],
+  "result": {
+    "id": "xintech_disintegrator:utility_module",
+    "count": 1
+  }
+}

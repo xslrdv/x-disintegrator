@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FRF",
+    "EXE",
+    "CMC"
+  ],
+  "key": {
+    "X": "xintech:module_base",
+    "R": "minecraft:redstone",
+    "E": "minecraft:repeater",
+    "F": "minecraft:feather",
+    "C": "minecraft:copper_ingot",
+    "M": "xintech:microchip"
+  },
+  "result": {
+    "id": "xintech_disintegrator:attack_speed_module",
+    "count": 1
+  }
+}
+
+

@@ -1,0 +1,85 @@
+{
+  "item.xintech_disintegrator.disintegrator": "Дезинтегратор",
+  "item.xintech_disintegrator.disintegrator.desc": "Энергетический мультиинструмент с возможностью настройки при помощи модульных улучшений.",
+  
+  "key.xintech_disintegrator.mode_menu": "Меню режимов дезинтегратора",
+  "key.xintech_disintegrator.efficiency_menu": "Меню эффективности дезинтегратора",
+  "key.xintech_disintegrator.modification_menu": "Меню модификации дезинтегратора",
+
+  "tooltip.xintech_disintegrator.mode": "Режим: %s",
+  "tooltip.xintech_disintegrator.efficiency": "Эффективность: %s",
+  "tooltip.xintech_disintegrator.modules": "Модули: %s",
+  "tooltip.xintech_disintegrator.stored_energy": "Энергия: %s",
+  
+  "module.xintech_disintegrator.efficiency": "Эффективность",
+  "module.xintech_disintegrator.hoe": "Мотыга",
+  "module.xintech_disintegrator.shears": "Ножницы",
+  "module.xintech_disintegrator.utility": "Утилитарный",
+  "module.xintech_disintegrator.silk_touch": "Шёлковое касание",
+  "module.xintech_disintegrator.energy": "Энергия",
+  "module.xintech_disintegrator.energy_saving": "Энергосбережение",
+  "module.xintech_disintegrator.fortune": "Удача",
+  "module.xintech_disintegrator.looting": "Добыча",
+  "module.xintech_disintegrator.damage": "Урон",
+  "module.xintech_disintegrator.attack_speed": "Скорость атаки",
+  "module.xintech_disintegrator.sweep": "Разящий клинок",
+
+  "mode.xintech_disintegrator.default": "Обычный",
+  "mode.xintech_disintegrator.silk_touch": "Шёлковое касание",
+  "mode.xintech_disintegrator.hoe": "Мотыга",
+  "mode.xintech_disintegrator.shears": "Ножницы",
+  "mode.xintech_disintegrator.utility": "Утилитарный",
+
+  "efficiency.xintech_disintegrator.off": "Выкл.",
+  "efficiency.xintech_disintegrator.slow": "Низкая",
+  "efficiency.xintech_disintegrator.normal": "Обычная",
+  "efficiency.xintech_disintegrator.fast": "Высокая",
+
+  "container.xintech_disintegrator.modification": "Модификация дезинтегратора",
+
+  "tooltip.xintech_disintegrator.modification.installed": "Установлено: %s/%s",
+  "tooltip.xintech_disintegrator.modification.toggle_hint": "Shift + ПКМ, чтобы включить/отключить модуль",
+  "tooltip.xintech_disintegrator.modification.remove_hint": "CTRL + ПКМ, чтобы извлечь 1 модуль",
+  "tooltip.xintech_disintegrator.modification.enabled": "Включено",
+  "tooltip.xintech_disintegrator.modification.disabled": "Отключено",
+  "tooltip.xintech_disintegrator.modification.energy": "Энергия",
+
+  "tooltip.xintech_disintegrator.module.target": "Цель: %s",
+  "tooltip.xintech_disintegrator.module.max": "Макс.: %s",
+
+  "item.xintech_disintegrator.hoe_module": "Модуль мотыги",
+  "item.xintech_disintegrator.hoe_module.desc": "Открывает режим мотыги для вспахивания земли и сбора урожая.",
+
+  "item.xintech_disintegrator.shears_module": "Модуль ножниц",
+  "item.xintech_disintegrator.shears_module.desc": "Открывает режим ножниц для стрижки мобов и добычи хрупких блоков.",
+
+  "item.xintech_disintegrator.utility_module": "Утилитарный модуль",
+  "item.xintech_disintegrator.utility_module.desc": "Открывает утилитарный режим для действий топора и лопаты по ПКМ.",
+  
+  "item.xintech_disintegrator.silk_touch_module": "Модуль шёлкового касания",
+  "item.xintech_disintegrator.silk_touch_module.desc": "Открывает режим шёлкового касания для добычи хрупких блоков в первозданном виде за счёт значительно большего расхода энергии.",
+
+  "item.xintech_disintegrator.efficiency_module": "Модуль эффективности",
+  "item.xintech_disintegrator.efficiency_module.desc": "Открывает более высокие уровни эффективности для ещё более быстрой добычи за счёт повышенного расхода энергии.",
+
+  "item.xintech_disintegrator.energy_module": "Энергетический модуль",
+  "item.xintech_disintegrator.energy_module.desc": "Увеличивает энергоёмкость инструмента на 4K FE за каждый модуль.",
+
+  "item.xintech_disintegrator.energy_saving_module": "Энергосберегающий модуль",
+  "item.xintech_disintegrator.energy_saving_module.desc": "Снижает энергопотребление инструмента на 10% за каждый модуль.",
+
+  "item.xintech_disintegrator.fortune_module": "Модуль удачи",
+  "item.xintech_disintegrator.fortune_module.desc": "Даёт эффект зачарования «Удача» за каждый модуль при добыче блоков (отключён в режиме шёлкового касания).",
+
+  "item.xintech_disintegrator.looting_module": "Модуль добычи",
+  "item.xintech_disintegrator.looting_module.desc": "Даёт эффект зачарования «Добыча» за каждый модуль при убийстве мобов.",
+
+  "item.xintech_disintegrator.damage_module": "Модуль урона",
+  "item.xintech_disintegrator.damage_module.desc": "Добавляет +2,5 ед. урона от атаки за каждый модуль ценой повышенного расхода энергии.",
+
+  "item.xintech_disintegrator.attack_speed_module": "Модуль скорости атаки",
+  "item.xintech_disintegrator.attack_speed_module.desc": "Добавляет +0,2 ед. скорости атаки за каждый модуль ценой повышенного расхода энергии.",
+
+  "item.xintech_disintegrator.sweep_module": "Модуль разящего клинка",
+  "item.xintech_disintegrator.sweep_module.desc": "Даёт разящую атаку меча для поражения нескольких целей одновременно."
+}

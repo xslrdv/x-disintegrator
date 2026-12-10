@@ -1,0 +1,85 @@
+{
+  "item.xintech_disintegrator.disintegrator": "Disintegrator",
+  "item.xintech_disintegrator.disintegrator.desc": "Energy-powered multi-tool, customizable with modular upgrades.",
+  
+  "key.xintech_disintegrator.mode_menu": "Disintegrator Mode Menu",
+  "key.xintech_disintegrator.efficiency_menu": "Disintegrator Efficiency Menu",
+  "key.xintech_disintegrator.modification_menu": "Disintegrator Modification Menu",
+
+  "tooltip.xintech_disintegrator.mode": "Mode: %s",
+  "tooltip.xintech_disintegrator.efficiency": "Efficiency: %s",
+  "tooltip.xintech_disintegrator.modules": "Modules: %s",
+  "tooltip.xintech_disintegrator.stored_energy": "Energy: %s",
+  
+  "module.xintech_disintegrator.efficiency": "Efficiency",
+  "module.xintech_disintegrator.hoe": "Hoe",
+  "module.xintech_disintegrator.shears": "Shears",
+  "module.xintech_disintegrator.utility": "Utility",
+  "module.xintech_disintegrator.silk_touch": "Silk Touch",
+  "module.xintech_disintegrator.energy": "Energy",
+  "module.xintech_disintegrator.energy_saving": "Energy Saving",
+  "module.xintech_disintegrator.fortune": "Fortune",
+  "module.xintech_disintegrator.looting": "Looting",
+  "module.xintech_disintegrator.damage": "Damage",
+  "module.xintech_disintegrator.attack_speed": "Attack Speed",
+  "module.xintech_disintegrator.sweep": "Sweep",
+
+  "mode.xintech_disintegrator.default": "Default",
+  "mode.xintech_disintegrator.silk_touch": "Silk Touch",
+  "mode.xintech_disintegrator.hoe": "Hoe",
+  "mode.xintech_disintegrator.shears": "Shears",
+  "mode.xintech_disintegrator.utility": "Utility",
+
+  "efficiency.xintech_disintegrator.off": "Off",
+  "efficiency.xintech_disintegrator.slow": "Slow",
+  "efficiency.xintech_disintegrator.normal": "Normal",
+  "efficiency.xintech_disintegrator.fast": "Fast",
+
+  "container.xintech_disintegrator.modification": "Disintegrator Modification",
+
+  "tooltip.xintech_disintegrator.modification.installed": "Installed: %s/%s",
+  "tooltip.xintech_disintegrator.modification.toggle_hint": "Shift + RMB to enable/disable module",
+  "tooltip.xintech_disintegrator.modification.remove_hint": "CTRL + RMB to remove 1 module",
+  "tooltip.xintech_disintegrator.modification.enabled": "Enabled",
+  "tooltip.xintech_disintegrator.modification.disabled": "Disabled",
+  "tooltip.xintech_disintegrator.modification.energy": "Energy",
+
+  "tooltip.xintech_disintegrator.module.target": "Target: %s",
+  "tooltip.xintech_disintegrator.module.max": "Max: %s",
+
+  "item.xintech_disintegrator.hoe_module": "Hoe Module",
+  "item.xintech_disintegrator.hoe_module.desc": "Unlocks Hoe mode for farming and harvesting.",
+
+  "item.xintech_disintegrator.shears_module": "Shears Module",
+  "item.xintech_disintegrator.shears_module.desc": "Unlocks Shears mode for shearing mobs and delicate blocks.",
+
+  "item.xintech_disintegrator.utility_module": "Utility Module",
+  "item.xintech_disintegrator.utility_module.desc": "Unlocks Utility mode for axe and shovel right-click actions.",
+  
+  "item.xintech_disintegrator.silk_touch_module": "Silk Touch Module",
+  "item.xintech_disintegrator.silk_touch_module.desc": "Unlocks Silk Touch mode for harvesting fragile blocks intact, at a significantly higher energy cost when used.",
+
+  "item.xintech_disintegrator.efficiency_module": "Efficiency Module",
+  "item.xintech_disintegrator.efficiency_module.desc": "Unlocks higher efficiency tiers for even faster mining, at an increased energy cost.",
+
+  "item.xintech_disintegrator.energy_module": "Energy Module",
+  "item.xintech_disintegrator.energy_module.desc": "Increases the tool's energy capacity by 4K FE per module.",
+
+  "item.xintech_disintegrator.energy_saving_module": "Energy Saving Module",
+  "item.xintech_disintegrator.energy_saving_module.desc": "Reduces the tool's energy consumption by 10% per module.",
+
+  "item.xintech_disintegrator.fortune_module": "Fortune Module",
+  "item.xintech_disintegrator.fortune_module.desc": "Grants the vanilla Fortune effect per module when mining blocks, disabled in Silk Touch mode.",
+
+  "item.xintech_disintegrator.looting_module": "Looting Module",
+  "item.xintech_disintegrator.looting_module.desc": "Grants the vanilla Looting effect per module when slaying mobs.",
+
+  "item.xintech_disintegrator.damage_module": "Damage Module",
+  "item.xintech_disintegrator.damage_module.desc": "Adds +2.5 attack damage per module at the cost of higher energy usage.",
+
+  "item.xintech_disintegrator.attack_speed_module": "Attack Speed Module",
+  "item.xintech_disintegrator.attack_speed_module.desc": "Adds +0.2 attack speed per module at the cost of higher energy usage.",
+
+  "item.xintech_disintegrator.sweep_module": "Sweep Module",
+  "item.xintech_disintegrator.sweep_module.desc": "Grants the vanilla sweeping sword attack to hit multiple targets."
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "xintech:module_base",
+    "minecraft:redstone",
+    "#c:tools/shear"
+  ],
+  "result": {
+    "id": "xintech_disintegrator:shears_module",
+    "count": 1
+  }
+}

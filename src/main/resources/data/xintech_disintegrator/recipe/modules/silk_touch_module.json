@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ARA",
+    "DXD",
+    "EME"
+  ],
+  "key": {
+    "X": "xintech:module_base",
+    "R": "minecraft:redstone",
+    "D": "minecraft:diamond",
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:ender_pearl",
+    "M": "xintech:microchip"
+  },
+  "result": {
+    "id": "xintech_disintegrator:silk_touch_module",
+    "count": 1
+  }
+}

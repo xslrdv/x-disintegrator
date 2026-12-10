@@ -1,0 +1,85 @@
+{
+  "item.xintech_disintegrator.disintegrator": "Dezintegrator",
+  "item.xintech_disintegrator.disintegrator.desc": "Zasilane energią narzędzie wielofunkcyjne z możliwością rozbudowy o ulepszenia modułowe.",
+  
+  "key.xintech_disintegrator.mode_menu": "Menu trybów dezintegratora",
+  "key.xintech_disintegrator.efficiency_menu": "Menu wydajności dezintegratora",
+  "key.xintech_disintegrator.modification_menu": "Menu modyfikacji dezintegratora",
+
+  "tooltip.xintech_disintegrator.mode": "Tryb: %s",
+  "tooltip.xintech_disintegrator.efficiency": "Wydajność: %s",
+  "tooltip.xintech_disintegrator.modules": "Moduły: %s",
+  "tooltip.xintech_disintegrator.stored_energy": "Energia: %s",
+  
+  "module.xintech_disintegrator.efficiency": "Wydajność",
+  "module.xintech_disintegrator.hoe": "Motyka",
+  "module.xintech_disintegrator.shears": "Nożyce",
+  "module.xintech_disintegrator.utility": "Użytkowy",
+  "module.xintech_disintegrator.silk_touch": "Jedwabny dotyk",
+  "module.xintech_disintegrator.energy": "Energia",
+  "module.xintech_disintegrator.energy_saving": "Oszczędzanie energii",
+  "module.xintech_disintegrator.fortune": "Szczęście",
+  "module.xintech_disintegrator.looting": "Grabież",
+  "module.xintech_disintegrator.damage": "Obrażenia",
+  "module.xintech_disintegrator.attack_speed": "Szybkość ataku",
+  "module.xintech_disintegrator.sweep": "Szerokie ostrze",
+
+  "mode.xintech_disintegrator.default": "Domyślny",
+  "mode.xintech_disintegrator.silk_touch": "Jedwabny dotyk",
+  "mode.xintech_disintegrator.hoe": "Motyka",
+  "mode.xintech_disintegrator.shears": "Nożyce",
+  "mode.xintech_disintegrator.utility": "Użytkowy",
+
+  "efficiency.xintech_disintegrator.off": "Wył.",
+  "efficiency.xintech_disintegrator.slow": "Wolno",
+  "efficiency.xintech_disintegrator.normal": "Normalnie",
+  "efficiency.xintech_disintegrator.fast": "Szybko",
+
+  "container.xintech_disintegrator.modification": "Modyfikacja dezintegratora",
+
+  "tooltip.xintech_disintegrator.modification.installed": "Zainstalowano: %s/%s",
+  "tooltip.xintech_disintegrator.modification.toggle_hint": "Shift + PPM, aby włączyć/wyłączyć moduł",
+  "tooltip.xintech_disintegrator.modification.remove_hint": "CTRL + PPM, aby usunąć 1 moduł",
+  "tooltip.xintech_disintegrator.modification.enabled": "Włączono",
+  "tooltip.xintech_disintegrator.modification.disabled": "Wyłączono",
+  "tooltip.xintech_disintegrator.modification.energy": "Energia",
+
+  "tooltip.xintech_disintegrator.module.target": "Cel: %s",
+  "tooltip.xintech_disintegrator.module.max": "Maks.: %s",
+
+  "item.xintech_disintegrator.hoe_module": "Moduł motyki",
+  "item.xintech_disintegrator.hoe_module.desc": "Odblokowuje tryb motyki do uprawy roli i zbiorów.",
+
+  "item.xintech_disintegrator.shears_module": "Moduł nożyc",
+  "item.xintech_disintegrator.shears_module.desc": "Odblokowuje tryb nożyc do strzyżenia mobów i delikatnych bloków.",
+
+  "item.xintech_disintegrator.utility_module": "Moduł użytkowy",
+  "item.xintech_disintegrator.utility_module.desc": "Odblokowuje tryb użytkowy dla akcji siekiery i łopaty pod PPM.",
+  
+  "item.xintech_disintegrator.silk_touch_module": "Moduł jedwabnego dotyku",
+  "item.xintech_disintegrator.silk_touch_module.desc": "Odblokowuje tryb jedwabnego dotyku pozwalający wydobywać kruche bloki w całości kosztem znacznie większego zużycia energii.",
+
+  "item.xintech_disintegrator.efficiency_module": "Moduł wydajności",
+  "item.xintech_disintegrator.efficiency_module.desc": "Odblokowuje wyższe poziomy wydajności dla jeszcze szybszego kopania kosztem większego zużycia energii.",
+
+  "item.xintech_disintegrator.energy_module": "Moduł energii",
+  "item.xintech_disintegrator.energy_module.desc": "Zwiększa pojemność energetyczną narzędzia o 4K FE na moduł.",
+
+  "item.xintech_disintegrator.energy_saving_module": "Moduł oszczędzania energii",
+  "item.xintech_disintegrator.energy_saving_module.desc": "Zmniejsza zużycie energii przez narzędzie o 10% na moduł.",
+
+  "item.xintech_disintegrator.fortune_module": "Moduł szczęścia",
+  "item.xintech_disintegrator.fortune_module.desc": "Zapewnia efekt zaklęcia Szczęście za każdy moduł podczas kopania bloków (wyłączone w trybie jedwabnego dotyku).",
+
+  "item.xintech_disintegrator.looting_module": "Moduł grabieży",
+  "item.xintech_disintegrator.looting_module.desc": "Zapewnia efekt zaklęcia Grabież za każdy moduł podczas zabijania mobów.",
+
+  "item.xintech_disintegrator.damage_module": "Moduł obrażeń",
+  "item.xintech_disintegrator.damage_module.desc": "Dodaje +2,5 obrażeń od ataku na moduł kosztem większego zużycia energii.",
+
+  "item.xintech_disintegrator.attack_speed_module": "Moduł szybkości ataku",
+  "item.xintech_disintegrator.attack_speed_module.desc": "Dodaje +0,2 szybkości ataku na moduł kosztem większego zużycia energii.",
+
+  "item.xintech_disintegrator.sweep_module": "Moduł szerokiego ostrza",
+  "item.xintech_disintegrator.sweep_module.desc": "Zapewnia zamaszysty atak miecza pozwalający trafić wiele celów naraz."
+}

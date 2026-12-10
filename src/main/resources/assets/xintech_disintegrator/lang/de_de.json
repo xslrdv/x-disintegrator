@@ -1,0 +1,85 @@
+{
+  "item.xintech_disintegrator.disintegrator": "Desintegrator",
+  "item.xintech_disintegrator.disintegrator.desc": "Energiebetriebenes Multifunktionswerkzeug, anpassbar durch modulare Upgrades.",
+  
+  "key.xintech_disintegrator.mode_menu": "Desintegrator-Modusmenü",
+  "key.xintech_disintegrator.efficiency_menu": "Desintegrator-Effizienzmenü",
+  "key.xintech_disintegrator.modification_menu": "Desintegrator-Modifikationsmenü",
+
+  "tooltip.xintech_disintegrator.mode": "Modus: %s",
+  "tooltip.xintech_disintegrator.efficiency": "Effizienz: %s",
+  "tooltip.xintech_disintegrator.modules": "Module: %s",
+  "tooltip.xintech_disintegrator.stored_energy": "Energie: %s",
+  
+  "module.xintech_disintegrator.efficiency": "Effizienz",
+  "module.xintech_disintegrator.hoe": "Hacke",
+  "module.xintech_disintegrator.shears": "Schere",
+  "module.xintech_disintegrator.utility": "Werkzeug",
+  "module.xintech_disintegrator.silk_touch": "Behutsamkeit",
+  "module.xintech_disintegrator.energy": "Energie",
+  "module.xintech_disintegrator.energy_saving": "Energiesparen",
+  "module.xintech_disintegrator.fortune": "Glück",
+  "module.xintech_disintegrator.looting": "Plünderung",
+  "module.xintech_disintegrator.damage": "Schaden",
+  "module.xintech_disintegrator.attack_speed": "Angriffsgeschwindigkeit",
+  "module.xintech_disintegrator.sweep": "Schwungkraft",
+
+  "mode.xintech_disintegrator.default": "Standard",
+  "mode.xintech_disintegrator.silk_touch": "Behutsamkeit",
+  "mode.xintech_disintegrator.hoe": "Hacke",
+  "mode.xintech_disintegrator.shears": "Schere",
+  "mode.xintech_disintegrator.utility": "Werkzeug",
+
+  "efficiency.xintech_disintegrator.off": "Aus",
+  "efficiency.xintech_disintegrator.slow": "Langsam",
+  "efficiency.xintech_disintegrator.normal": "Normal",
+  "efficiency.xintech_disintegrator.fast": "Schnell",
+
+  "container.xintech_disintegrator.modification": "Desintegrator-Modifikation",
+
+  "tooltip.xintech_disintegrator.modification.installed": "Installiert: %s/%s",
+  "tooltip.xintech_disintegrator.modification.toggle_hint": "Umschalt + Rechtsklick zum Aktivieren/Deaktivieren des Moduls",
+  "tooltip.xintech_disintegrator.modification.remove_hint": "Strg + Rechtsklick zum Entfernen von 1 Modul",
+  "tooltip.xintech_disintegrator.modification.enabled": "Aktiviert",
+  "tooltip.xintech_disintegrator.modification.disabled": "Deaktiviert",
+  "tooltip.xintech_disintegrator.modification.energy": "Energie",
+
+  "tooltip.xintech_disintegrator.module.target": "Ziel: %s",
+  "tooltip.xintech_disintegrator.module.max": "Max.: %s",
+
+  "item.xintech_disintegrator.hoe_module": "Hacken-Modul",
+  "item.xintech_disintegrator.hoe_module.desc": "Schaltet den Hacken-Modus für Landwirtschaft und Ernte frei.",
+
+  "item.xintech_disintegrator.shears_module": "Scheren-Modul",
+  "item.xintech_disintegrator.shears_module.desc": "Schaltet den Scheren-Modus zum Scheren von Kreaturen und empfindlichen Blöcken frei.",
+
+  "item.xintech_disintegrator.utility_module": "Werkzeug-Modul",
+  "item.xintech_disintegrator.utility_module.desc": "Schaltet den Werkzeug-Modus für Rechtsklick-Aktionen von Axt und Schaufel frei.",
+  
+  "item.xintech_disintegrator.silk_touch_module": "Behutsamkeits-Modul",
+  "item.xintech_disintegrator.silk_touch_module.desc": "Schaltet den Behutsamkeits-Modus frei, um zerbrechliche Blöcke unversehrt abzubauen – bei deutlich höherem Energieverbrauch.",
+
+  "item.xintech_disintegrator.efficiency_module": "Effizienz-Modul",
+  "item.xintech_disintegrator.efficiency_module.desc": "Schaltet höhere Effizienzstufen für noch schnelleres Abbauen bei erhöhtem Energieverbrauch frei.",
+
+  "item.xintech_disintegrator.energy_module": "Energie-Modul",
+  "item.xintech_disintegrator.energy_module.desc": "Erhöht die Energiekapazität des Werkzeugs um 4K FE pro Modul.",
+
+  "item.xintech_disintegrator.energy_saving_module": "Energiespar-Modul",
+  "item.xintech_disintegrator.energy_saving_module.desc": "Verringert den Energieverbrauch des Werkzeugs um 10 % pro Modul.",
+
+  "item.xintech_disintegrator.fortune_module": "Glücks-Modul",
+  "item.xintech_disintegrator.fortune_module.desc": "Gewährt beim Abbauen von Blöcken den Effekt „Glück“ pro Modul (im Behutsamkeits-Modus deaktiviert).",
+
+  "item.xintech_disintegrator.looting_module": "Plünderungs-Modul",
+  "item.xintech_disintegrator.looting_module.desc": "Gewährt beim Besiegen von Kreaturen den Effekt „Plünderung“ pro Modul.",
+
+  "item.xintech_disintegrator.damage_module": "Schadens-Modul",
+  "item.xintech_disintegrator.damage_module.desc": "Fügt +2,5 Angriffsschaden pro Modul hinzu, erhöht aber den Energieverbrauch.",
+
+  "item.xintech_disintegrator.attack_speed_module": "Angriffsgeschwindigkeits-Modul",
+  "item.xintech_disintegrator.attack_speed_module.desc": "Fügt +0,2 Angriffsgeschwindigkeit pro Modul hinzu, erhöht aber den Energieverbrauch.",
+
+  "item.xintech_disintegrator.sweep_module": "Schwungkraft-Modul",
+  "item.xintech_disintegrator.sweep_module.desc": "Gewährt den Schwungangriff des Schwertes, um mehrere Ziele gleichzeitig zu treffen."
+}

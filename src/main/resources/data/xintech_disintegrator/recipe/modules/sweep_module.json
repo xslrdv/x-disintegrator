@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "xintech:module_base",
+    "minecraft:redstone",
+    "minecraft:lead",
+    "minecraft:iron_chain"
+  ],
+  "result": {
+    "id": "xintech_disintegrator:sweep_module",
+    "count": 1
+  }
+}
