@@ -1,6 +1,6 @@
 /*
  * X in Tech: Disintegrator - A mod adding the Disintegrator - a balanced, industrial-style, energy-powered multi-tool, customizable with modular upgrades. Part of the X in Tech series.
-
+ * Copyright (C) 2026 xslrdv
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published
