@@ -29,7 +29,7 @@ A **Minecraft** mod for **NeoForge** that introduces a balanced, industrial-styl
 
 ## 🧩 Recommended Companion Mods
 
-Aside from the required core **X in Tech** mod, **X in Tech: Disintegrator** works seamlessly with any Forge Energy (FE) compatible power source. Pairing it with **my** other *balanced*, *industrial-style* addons creates a cohesive tech ecosystem:
+Aside from the required core **X in Tech** mod, **X in Tech: Disintegrator** works seamlessly with any Forge Energy (FE) compatible power source.Pairing it with my other balanced, industrial-style modular mods to build a cohesive tech ecosystem:
 
 * **Coming Soon...**
 ---
