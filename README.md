@@ -11,11 +11,11 @@ A **Minecraft** mod for **NeoForge** that introduces a balanced, industrial-styl
 
 * **🔄 Radial Mode Selector (<kbd>C</kbd>):** Press **C** to open a radial menu and quickly switch between active tool modes (such as **Silk Touch**, **Utility**, **Hoe**, or **Shears**) on the fly.
 * **🔄 Radial Efficiency Selector (<kbd>V</kbd>):** Press **V** to open a radial menu and instantly switch between **Off**, **Slow**, **Normal**, and **Fast** mining efficiencies (break speed) to match your current task and energy budget.
+* **🔋 Flexible Charging:** Recharge the Disintegrator using any external Forge Energy (FE) source, or directly inside the tool's modification screen (<kbd>Z</kbd>) via a built-in **Redstone** fuel slot for on-the-go power.
 * **🔧 Modular Upgrade System (<kbd>Z</kbd>):** Press **Z** to open the built-in modification screen where you can install, stack, temporarily disable, or remove modules:
     * **Functional Modes:** Unlock distinct tool behaviors including **Silk Touch**, **Utility** (axe/shovel right-click actions), **Hoe**, and **Shears**.
     * **Performance & Combat:** Scale mining efficiency, **Fortune**, **Looting**, **Attack Damage**, **Attack Speed**, and **Sweep Attacks**.
     * **Power Management:** Increase internal energy storage and improve energy efficiency per operation.
-* **🔋 Flexible Charging:** Recharge the Disintegrator using any external Forge Energy (FE) source, or directly inside the tool's modification screen (<kbd>Z</kbd>) via a built-in **Redstone** fuel slot for on-the-go power.
 
 ---
 
